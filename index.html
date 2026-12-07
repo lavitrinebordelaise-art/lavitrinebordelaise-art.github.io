@@ -544,10 +544,11 @@ document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener
   var f=a.getAttribute('data-formule'),sel=document.getElementById('formule');if(f&&sel)sel.value=f;
   if(a.hasAttribute('data-serenite')){var cb=document.getElementById('serenite');if(cb)cb.checked=true;}
   t.scrollIntoView({behavior:'smooth',block:'start'});
-  try{history.replaceState(null,'','#'+id)}catch(err){}
+  try{history.replaceState(null,'',location.pathname+location.search)}catch(err){}
   if(f||a.hasAttribute('data-serenite')){var n=document.querySelector('#devis input[name="Nom"]');if(n)setTimeout(function(){n.focus({preventScroll:true})},700);
     if(sel){sel.style.outline='2px solid #D4A55A';setTimeout(function(){sel.style.outline=''},2500)}}
 })});
+if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(err){}}
 document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){var d=document.getElementById(b.getAttribute('data-open'));if(!d)return;if(d.showModal){d.showModal()}else{d.setAttribute('open','')}})});
 document.querySelectorAll('dialog').forEach(function(d){d.addEventListener('click',function(e){if(e.target===d||e.target.hasAttribute('data-close')){d.close?d.close():d.removeAttribute('open')}})});
 
