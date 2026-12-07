@@ -462,7 +462,10 @@ summary::-webkit-details-marker{display:none}details[open] .vb-plus{transform:ro
 <input type="hidden" name="from_name" value="Site La Vitrine Bordelaise">
 <input type="hidden" name="subject" value="Nouvelle demande de devis – La Vitrine Bordelaise">
 <input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Nom et prénom<input type="text" name="Nom" required autocomplete="name" style="padding: 14px; border-radius: 10px; border: 1px solid #4A443B; background: #2A2723; color: #F6F1E7; font-size: 16px"></label>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Prénom<input type="text" name="Prenom" required autocomplete="given-name" style="padding: 14px; border-radius: 10px; border: 1px solid #4A443B; background: #2A2723; color: #F6F1E7; font-size: 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Nom<input type="text" name="Nom" required autocomplete="family-name" style="padding: 14px; border-radius: 10px; border: 1px solid #4A443B; background: #2A2723; color: #F6F1E7; font-size: 16px"></label>
+</div>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Nom de votre commerce<input type="text" name="Commerce" required style="padding: 14px; border-radius: 10px; border: 1px solid #4A443B; background: #2A2723; color: #F6F1E7; font-size: 16px"></label>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">E-mail<input type="email" name="email" required autocomplete="email" style="padding: 14px; border-radius: 10px; border: 1px solid #4A443B; background: #2A2723; color: #F6F1E7; font-size: 16px"></label>
@@ -545,7 +548,7 @@ document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener
   if(a.hasAttribute('data-serenite')){var cb=document.getElementById('serenite');if(cb)cb.checked=true;}
   t.scrollIntoView({behavior:'smooth',block:'start'});
   try{history.replaceState(null,'',location.pathname+location.search)}catch(err){}
-  if(f||a.hasAttribute('data-serenite')){var n=document.querySelector('#devis input[name="Nom"]');if(n)setTimeout(function(){n.focus({preventScroll:true})},700);
+  if(f||a.hasAttribute('data-serenite')){var n=document.querySelector('#devis input[name="Prenom"]');if(n)setTimeout(function(){n.focus({preventScroll:true})},700);
     if(sel){sel.style.outline='2px solid #D4A55A';setTimeout(function(){sel.style.outline=''},2500)}}
 })});
 if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(err){}}
@@ -560,7 +563,7 @@ btn.addEventListener('click',function(){setTimeout(sync,0)});cb.addEventListener
 f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button[type=submit]'),t=b.textContent;if(location.protocol==='file:'){var n=document.getElementById('note-apercu');if(!n){n=document.createElement('p');n.id='note-apercu';n.setAttribute('role','status');n.style.cssText='margin:0;padding:12px 14px;border-radius:10px;background:#3A2F1E;color:#F6E3B8;font-size:14px;line-height:1.5';b.insertAdjacentElement('afterend',n)}n.textContent='Aperçu local : le site est ouvert comme un fichier, donc rien n’est envoyé. Le formulaire fonctionnera une fois le site en ligne.';return;}b.disabled=true;b.textContent='Envoi en cours…';
 var d={};new FormData(f).forEach(function(v,k){d[k]=v});if(d.botcheck)return;
 fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
-.then(function(r){return r.json()}).then(function(r){if(r&&(r.success===true||r.success==='true')){var p=(d.Nom||'').trim().split(/\s+/)[0];
+.then(function(r){return r.json()}).then(function(r){if(r&&(r.success===true||r.success==='true')){var p=(d.Prenom||'').trim();
 document.getElementById('merci-titre').textContent=p?'Merci '+p+' !':'Merci !';f.hidden=true;m.hidden=false;m.scrollIntoView({behavior:'smooth',block:'center'});m.focus({preventScroll:true});}
 else{throw new Error('refus')}})
 .catch(function(){b.disabled=false;b.textContent=t;HTMLFormElement.prototype.submit.call(f)});});})();
