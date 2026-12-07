@@ -457,11 +457,11 @@ summary::-webkit-details-marker{display:none}details[open] .vb-plus{transform:ro
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D9CFBE">Maquette gratuite et devis sans engagement. Nous vous répondons sous 24 h.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.9"><a href="mailto:contact@lavitrinebordelaise.fr" style="color: #F6F1E7; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere">contact@lavitrinebordelaise.fr</a><br><a href="tel:+33641292407" style="color: #F6F1E7; text-decoration: underline; text-underline-offset: 3px">06 41 29 24 07</a><br>Bordeaux et alentours</p>
 </div>
-<form id="devis" action="https://formsubmit.co/contact@lavitrinebordelaise.fr" method="POST" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<input type="hidden" name="_subject" value="Nouvelle demande de devis – La Vitrine Bordelaise">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_autoresponse" value="Bonjour, merci pour votre demande de devis ! Nous l'avons bien reçue et nous vous recontactons sous 24 h. À très vite, Nino et Valentin – La Vitrine Bordelaise · 06 41 29 24 07">
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
+<form id="devis" action="https://api.web3forms.com/submit" method="POST" style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<input type="hidden" name="access_key" value="CLE_WEB3FORMS">
+<input type="hidden" name="from_name" value="Site La Vitrine Bordelaise">
+<input type="hidden" name="subject" value="Nouvelle demande de devis – La Vitrine Bordelaise">
+<input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Nom et prénom<input type="text" name="Nom" required autocomplete="name" style="padding: 14px; border-radius: 10px; border: 1px solid #4A443B; background: #2A2723; color: #F6F1E7; font-size: 16px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">Nom de votre commerce<input type="text" name="Commerce" required style="padding: 14px; border-radius: 10px; border: 1px solid #4A443B; background: #2A2723; color: #F6F1E7; font-size: 16px"></label>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
@@ -558,8 +558,8 @@ btn.addEventListener('click',function(){setTimeout(sync,0)});cb.addEventListener
 
 (function(){var f=document.getElementById('devis'),m=document.getElementById('merci');if(!f||!m||!window.fetch)return;
 f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button[type=submit]'),t=b.textContent;if(location.protocol==='file:'){var n=document.getElementById('note-apercu');if(!n){n=document.createElement('p');n.id='note-apercu';n.setAttribute('role','status');n.style.cssText='margin:0;padding:12px 14px;border-radius:10px;background:#3A2F1E;color:#F6E3B8;font-size:14px;line-height:1.5';b.insertAdjacentElement('afterend',n)}n.textContent='Aperçu local : le site est ouvert comme un fichier, donc rien n’est envoyé. Le formulaire fonctionnera une fois le site en ligne.';return;}b.disabled=true;b.textContent='Envoi en cours…';
-var d={};new FormData(f).forEach(function(v,k){d[k]=v});if(d._honey)return;
-fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
+var d={};new FormData(f).forEach(function(v,k){d[k]=v});if(d.botcheck)return;
+fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
 .then(function(r){return r.json()}).then(function(r){if(r&&(r.success===true||r.success==='true')){var p=(d.Nom||'').trim().split(/\s+/)[0];
 document.getElementById('merci-titre').textContent=p?'Merci '+p+' !':'Merci !';f.hidden=true;m.hidden=false;m.scrollIntoView({behavior:'smooth',block:'center'});m.focus({preventScroll:true});}
 else{throw new Error('refus')}})
