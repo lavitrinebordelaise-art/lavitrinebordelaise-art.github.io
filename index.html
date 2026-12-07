@@ -28,13 +28,36 @@ a[data-formule="Premium – 790 €"]:hover{background:#D4A55A!important;color:#
 @media (prefers-reduced-motion:reduce){a[data-formule]:hover{transform:none}}
 summary::-webkit-details-marker{display:none}details[open] .vb-plus{transform:rotate(45deg)}.vb-plus{transition:transform .2s}
 @media (max-width:600px){.vb-h1{font-size:38px!important}.vb-hero{height:380px!important}.vb-lt{font-size:13px!important}.vb-lb{display:none!important}}
+.vb-burger{display:none}
+@media (max-width:940px){
+.vb-burger{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid #E2D8C6;border-radius:12px;background:#FFFFFF;color:#1C1A17;cursor:pointer;padding:0;order:1}
+.vb-head{padding:14px 20px!important;gap:0!important}
+.vb-head>a:first-child{order:0}
+.vb-head>nav,.vb-head>.vb-cta{display:none!important;order:2;flex-basis:100%}
+.vb-head.vb-open>nav{display:flex!important;flex-direction:column;gap:0!important;margin-top:12px;border-top:1px solid #E2D8C6}
+.vb-head.vb-open>nav a{padding:14px 2px;border-bottom:1px solid #E2D8C6;font-size:17px}
+.vb-head.vb-open>nav a::after{display:none}
+.vb-head.vb-open>.vb-cta{display:block!important;order:3;text-align:center;margin:16px 0 6px;padding:14px 22px!important}
+.vb-burger .vb-x{display:none}.vb-head.vb-open .vb-burger .vb-x{display:block}.vb-head.vb-open .vb-burger .vb-3{display:none}
+}
+@media (max-width:600px){
+body>div>section{padding-top:56px!important;padding-bottom:56px!important;padding-left:20px!important;padding-right:20px!important}
+#accueil{padding-top:36px!important;gap:36px!important}
+section h2{font-size:32px!important}
+section div[style*="gap: 48px"],section[style*="gap: 48px"]{gap:32px!important}
+#equipe div[style*="minmax(220px"]{grid-template-columns:1fr 1fr!important;gap:14px!important}
+#equipe [role=img]{height:170px!important}
+#equipe [role=img]>div{transform:scale(.62)}
+#equipe h3{font-size:17px!important}
+#equipe h3+p{font-size:14px}
+}
 </style>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #1C1A17; background: #F6F1E7; width: 100%">
 
 <header style="border-bottom: 1px solid #E2D8C6">
-<div style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div class="vb-head" style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#accueil" aria-label="La Vitrine Bordelaise – accueil" style="display: flex; align-items: center; gap: 12px; color: #1C1A17; text-decoration: none">
 <svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" style="flex: none">
 <rect width="48" height="48" rx="11" fill="#6E1F33"/>
@@ -56,7 +79,8 @@ summary::-webkit-details-marker{display:none}details[open] .vb-plus{transform:ro
 <a href="#equipe" style="color: #1C1A17; text-decoration: none">Équipe</a>
 <a href="#faq" style="color: #1C1A17; text-decoration: none">FAQ</a>
 </nav>
-<a class="vb-hov-fill" href="#contact" style="background: #7A2333; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 15px">Demander un devis</a>
+<a class="vb-hov-fill vb-cta" href="#contact" style="background: #7A2333; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 15px">Demander un devis</a>
+<button type="button" class="vb-burger" aria-label="Ouvrir le menu" aria-expanded="false"><svg class="vb-3" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="vb-x" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 </div>
 </header>
 
@@ -551,6 +575,10 @@ document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener
   if(f||a.hasAttribute('data-serenite')){var n=document.querySelector('#devis input[name="Prenom"]');if(n)setTimeout(function(){n.focus({preventScroll:true})},700);
     if(sel){sel.style.outline='2px solid #D4A55A';setTimeout(function(){sel.style.outline=''},2500)}}
 })});
+(function(){var h=document.querySelector('.vb-head'),b=h&&h.querySelector('.vb-burger');if(!b)return;
+function set(o){h.classList.toggle('vb-open',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')}
+b.addEventListener('click',function(){set(!h.classList.contains('vb-open'))});
+h.querySelectorAll('nav a,.vb-cta').forEach(function(a){a.addEventListener('click',function(){set(false)})});})();
 if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(err){}}
 document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){var d=document.getElementById(b.getAttribute('data-open'));if(!d)return;if(d.showModal){d.showModal()}else{d.setAttribute('open','')}})});
 document.querySelectorAll('dialog').forEach(function(d){d.addEventListener('click',function(e){if(e.target===d||e.target.hasAttribute('data-close')){d.close?d.close():d.removeAttribute('open')}})});
