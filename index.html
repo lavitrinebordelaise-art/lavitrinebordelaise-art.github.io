@@ -51,12 +51,17 @@ section div[style*="gap: 48px"],section[style*="gap: 48px"]{gap:32px!important}
 #equipe h3{font-size:17px!important}
 #equipe h3+p{font-size:14px}
 }
+/* Barre du haut : se cache en descendant, réapparaît en remontant */
+.vb-top{position:sticky;top:0;z-index:100;background:#F6F1E7;transition:transform .35s ease,box-shadow .35s ease}
+.vb-top.vb-scrolled{box-shadow:0 6px 20px rgba(28,26,23,.08)}
+.vb-top.vb-hidden{transform:translateY(-100%);box-shadow:none}
+@media (prefers-reduced-motion:reduce){.vb-top{transition:none}}
 </style>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #1C1A17; background: #F6F1E7; width: 100%">
 
-<header style="border-bottom: 1px solid #E2D8C6">
+<header class="vb-top" style="border-bottom: 1px solid #E2D8C6">
 <div class="vb-head" style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#accueil" aria-label="La Vitrine Bordelaise – accueil" style="display: flex; align-items: center; gap: 12px; color: #1C1A17; text-decoration: none">
 <svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" style="flex: none">
@@ -595,6 +600,20 @@ fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json','Accept
 document.getElementById('merci-titre').textContent=p?'Merci '+p+' !':'Merci !';f.hidden=true;m.hidden=false;m.scrollIntoView({behavior:'smooth',block:'center'});m.focus({preventScroll:true});}
 else{throw new Error('refus')}})
 .catch(function(){b.disabled=false;b.textContent=t;HTMLFormElement.prototype.submit.call(f)});});})();
+(function(){var top=document.querySelector('.vb-top');if(!top)return;var head=top.querySelector('.vb-head');
+var last=window.scrollY,lock=0,ticking=false;
+function upd(){ticking=false;var y=Math.max(window.scrollY,0),h=top.offsetHeight,d=y-last;
+top.classList.toggle('vb-scrolled',y>4);
+if(head&&head.classList.contains('vb-open')){top.classList.remove('vb-hidden');last=y;return}
+if(y<=h){top.classList.remove('vb-hidden')}
+else if(Date.now()<lock){}
+else if(d>6){top.classList.add('vb-hidden')}
+else if(d<-6){top.classList.remove('vb-hidden')}
+if(Math.abs(d)>6||y<=h)last=y}
+window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(upd)}},{passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){if(a.getAttribute('href')==='#accueil')return;top.classList.add('vb-hidden');lock=Date.now()+1000})});
+top.addEventListener('focusin',function(){top.classList.remove('vb-hidden')});
+upd();})();
 </script>
 </body>
 </html>
