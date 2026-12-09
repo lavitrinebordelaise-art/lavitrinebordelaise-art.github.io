@@ -102,6 +102,36 @@ section div[style*="gap: 48px"],section[style*="gap: 48px"]{gap:32px!important}
 .vb-m-cta{margin:auto 7% 0;background:#5B2A45;color:#fff;font-size:7px;font-weight:600;text-align:center;padding:6px;border-radius:999px}
 .vb-m-home{align-self:center;width:36%;height:3px;border-radius:2px;background:#1C1A17;margin:7% 0 4%}
 @media (max-width:600px){.vb-site-h{font-size:12px!important}.vb-site-p,.vb-site-stars{display:none}.vb-site-links>span:not(.vb-site-btn){display:none}.vb-mac{top:12%;left:4%;width:84%}}
+/* Formules : fenêtres de navigateur réalistes */
+.vb-bw{border-radius:12px;overflow:hidden;background:#FBF7F3;border:1px solid rgba(28,26,23,.12);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 22px 44px -12px rgba(43,37,48,.28),0 6px 14px rgba(43,37,48,.08)}
+.vb-bw-bar{height:30px;display:flex;align-items:center;gap:10px;padding:0 10px;background:linear-gradient(#F3EFEA,#E8E3DC);border-bottom:1px solid #D8D1C6}
+.vb-bw-dots{display:flex;gap:6px;flex:1}.vb-bw-dots i{width:10px;height:10px;border-radius:50%;background:#FF5F57;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.18)}.vb-bw-dots i:nth-child(2){background:#FEBC2E}.vb-bw-dots i:nth-child(3){background:#28C840}
+.vb-bw-url{flex:0 1 60%;display:flex;align-items:center;justify-content:center;gap:5px;height:19px;border-radius:6px;background:#FFFFFF;border:1px solid #DDD6CC;font-size:9.5px;color:#5E574E;white-space:nowrap;overflow:hidden}.vb-bw-url svg{color:#8E877D;flex:none}
+.vb-bw-sp{flex:1}
+.vb-bw-page{height:250px;box-sizing:border-box;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif;color:#2A1E24;overflow:hidden}
+.vb-bw img{display:block;object-fit:cover;background:#EADBD6}
+.vb-bw-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid #EFE4E2}
+.vb-bw-logo{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;font-size:14px;color:#5B2A45}
+.vb-bw-links{display:flex;gap:8px;font-size:7.5px;color:#5A4A52}.vb-bw-links .on{color:#5B2A45;font-weight:700;border-bottom:1.5px solid #5B2A45}
+.vb-bw-btn{background:#5B2A45;color:#fff;font-size:7.5px;font-weight:600;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.vb-bw-kick{font-size:6px;letter-spacing:.14em;text-transform:uppercase;color:#8A4D6B;font-weight:600}
+.vb-bw-h{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:17px;line-height:1.1}
+.vb-bw-h2{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:15px}
+.vb-bw-p{font-size:7.5px;line-height:1.5;color:#6A5A62}
+.vb-std-hero{flex:1;display:flex;gap:12px;padding:12px 0 8px 16px;min-height:0}
+.vb-std-txt{flex:1.1;display:flex;flex-direction:column;justify-content:center;gap:7px}
+.vb-std-pics{flex:1;position:relative}
+.vb-std-a{position:absolute;right:0;top:0;width:82%;height:100%;border-radius:60px 0 0 0}
+.vb-std-b{position:absolute;left:0;bottom:4px;width:44%;aspect-ratio:1;border-radius:8px;border:2px solid #FBF7F3;box-shadow:0 6px 14px rgba(42,30,36,.25)}
+.vb-std-info{display:flex;border-top:1px solid #EFE4E2;background:#F6EEEB}
+.vb-std-info>span{flex:1;padding:7px 10px;font-size:6.5px;color:#5A4A52;display:flex;flex-direction:column;gap:1px}.vb-std-info>span+span{border-left:1px solid #EFE4E2}.vb-std-info b{font-size:6px;letter-spacing:.08em;text-transform:uppercase;color:#8A4D6B}
+.vb-adv-head{display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px}
+.vb-adv-chips{display:flex;gap:4px}.vb-adv-chips span{font-size:6.5px;padding:3px 8px;border-radius:999px;border:1px solid #EADCDD;background:#fff;color:#5A4A52}.vb-adv-chips .on{background:#5B2A45;border-color:#5B2A45;color:#fff}
+.vb-adv-grid{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;gap:5px;padding:0 14px 12px;min-height:0}
+.vb-adv-grid img{width:100%;height:100%;border-radius:6px}
+.vb-pm-wed{width:20px;height:24px;border-radius:9px 9px 3px 3px;flex:none}
+.vb-pm-news{width:24px;height:19px;border-radius:4px;flex:none}
+.vb-pm-insta{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.vb-pm-insta img{width:100%;aspect-ratio:1;border-radius:3px}
 </style>
 </head>
 <body>
@@ -333,26 +363,20 @@ section div[style*="gap: 48px"],section[style*="gap: 48px"]{gap:32px!important}
 
 <!-- Exemple Standard -->
 <div style="display: flex; flex-direction: column; gap: 16px">
-<div aria-hidden="true" style="border-radius: 16px; overflow: hidden; border: 1px solid #E2D8C6; background: #FBF7F5; box-shadow: 0 10px 30px rgba(28,26,23,.08)">
-<div style="height: 26px; background: #EEE7DC; display: flex; align-items: center; gap: 5px; padding: 0 12px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC4B2"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC4B2"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC4B2"></span></div>
-<div style="height: 250px; padding: 14px 18px; box-sizing: border-box; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #EADCDD; padding-bottom: 10px">
-<span style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 15px; color: #5B2A45">Salon Élise</span>
-<span style="background: #5B2A45; color: #fff; font-size: 8px; font-weight: 600; padding: 4px 8px; border-radius: 999px">Prendre RDV</span>
+<div aria-hidden="true" class="vb-bw">
+<div class="vb-bw-bar"><span class="vb-bw-dots"><i></i><i></i><i></i></span><span class="vb-bw-url"><svg width="7" height="8" viewBox="0 0 10 12" aria-hidden="true"><path d="M2.5 5V3.5a2.5 2.5 0 0 1 5 0V5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1" y="5" width="8" height="6.5" rx="1.5" fill="currentColor"/></svg>salon-elise.fr</span><span class="vb-bw-sp"></span></div>
+<div class="vb-bw-page vb-std">
+<div class="vb-bw-nav"><span class="vb-bw-logo">Salon Élise</span><span class="vb-bw-btn">Prendre RDV</span></div>
+<div class="vb-std-hero">
+<div class="vb-std-txt">
+<span class="vb-bw-kick">Salon de coiffure · Bordeaux</span>
+<span class="vb-bw-h">Révélez la beauté de vos cheveux</span>
+<span class="vb-bw-p">Coupe, couleur et balayage, avec ou sans rendez-vous.</span>
+<span class="vb-bw-btn" style="align-self:flex-start">Prendre rendez-vous</span>
 </div>
-<div style="display: flex; gap: 14px; align-items: center; flex: 1">
-<div style="flex: 1.3; display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 7px; letter-spacing: .14em; color: #8A4D6B; font-weight: 600">SALON DE COIFFURE</span>
-<span style="font-family: 'Playfair Display', Georgia, serif; font-size: 19px; line-height: 1.1; color: #2A1E24">Révélez la beauté de vos cheveux</span>
-<span style="height: 5px; width: 90%; background: #EADCDD; border-radius: 3px"></span>
-<span style="height: 5px; width: 70%; background: #EADCDD; border-radius: 3px"></span>
-<span style="align-self: flex-start; margin-top: 4px; background: #5B2A45; color: #fff; font-size: 8px; font-weight: 600; padding: 5px 10px; border-radius: 999px">Prendre rendez-vous</span>
+<div class="vb-std-pics"><img class="vb-std-a" src="https://images.unsplash.com/photo-1619718633303-3e73266c5b6c?auto=format&amp;fit=crop&amp;crop=faces&amp;w=300&amp;h=400&amp;q=70" alt="" loading="lazy" decoding="async"><img class="vb-std-b" src="https://images.unsplash.com/photo-1629397685944-7073f5589754?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.62&amp;fp-y=.62&amp;fp-z=1.25&amp;w=260&amp;h=260&amp;q=70" alt="" loading="lazy" decoding="async"></div>
 </div>
-<div style="flex: 1; display: flex; gap: 6px">
-<span style="flex: 1; height: 130px; border-radius: 60px 60px 8px 8px; background: #EFD9DC"></span>
-<span style="flex: 1; height: 130px; margin-top: 18px; border-radius: 8px 8px 60px 60px; background: #F4E6E3"></span>
-</div>
-</div>
+<div class="vb-std-info"><span><b>Horaires</b>Mar.–sam. 9h–19h</span><span><b>Adresse</b>12 rue Notre-Dame</span><span><b>Téléphone</b>05 56 00 00 00</span></div>
 </div>
 </div>
 <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #7A2333">Formule Standard · 290 €</p>
@@ -362,21 +386,12 @@ section div[style*="gap: 48px"],section[style*="gap: 48px"]{gap:32px!important}
 
 <!-- Exemple Avancé -->
 <div style="display: flex; flex-direction: column; gap: 16px">
-<div aria-hidden="true" style="border-radius: 16px; overflow: hidden; border: 1px solid #E2D8C6; background: #FBF7F5; box-shadow: 0 10px 30px rgba(28,26,23,.08)">
-<div style="height: 26px; background: #EEE7DC; display: flex; align-items: center; gap: 5px; padding: 0 12px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC4B2"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC4B2"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC4B2"></span></div>
-<div style="height: 250px; padding: 14px 18px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
-<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #EADCDD; padding-bottom: 10px; gap: 8px">
-<span style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 15px; color: #5B2A45">Salon Élise</span>
-<span style="display: flex; gap: 7px; font-size: 7.5px; color: #5A4A52"><span style="color: #5B2A45; font-weight: 600">Accueil</span><span>Le salon</span><span>Tarifs</span><span>Galerie</span><span>Contact</span></span>
-</div>
-<div style="text-align: center; display: flex; flex-direction: column; gap: 4px; align-items: center">
-<span style="font-family: 'Playfair Display', Georgia, serif; font-size: 16px; color: #2A1E24">Nos réalisations</span>
-<span style="display: flex; gap: 5px"><span style="background: #5B2A45; color: #fff; font-size: 7px; padding: 3px 8px; border-radius: 999px">Tout</span><span style="border: 1px solid #EADCDD; background: #fff; font-size: 7px; padding: 3px 8px; border-radius: 999px; color: #5A4A52">Coupes</span><span style="border: 1px solid #EADCDD; background: #fff; font-size: 7px; padding: 3px 8px; border-radius: 999px; color: #5A4A52">Couleurs</span></span>
-</div>
-<div style="flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px">
-<span style="border-radius: 8px; background: #EFD9DC"></span><span style="border-radius: 8px; background: #F4E6E3"></span><span style="border-radius: 8px; background: #EFD9DC"></span><span style="border-radius: 8px; background: #F4E6E3"></span>
-<span style="border-radius: 8px; background: #F4E6E3"></span><span style="border-radius: 8px; background: #EFD9DC"></span><span style="border-radius: 8px; background: #F4E6E3"></span><span style="border-radius: 8px; background: #EFD9DC"></span>
-</div>
+<div aria-hidden="true" class="vb-bw">
+<div class="vb-bw-bar"><span class="vb-bw-dots"><i></i><i></i><i></i></span><span class="vb-bw-url"><svg width="7" height="8" viewBox="0 0 10 12" aria-hidden="true"><path d="M2.5 5V3.5a2.5 2.5 0 0 1 5 0V5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1" y="5" width="8" height="6.5" rx="1.5" fill="currentColor"/></svg>salon-elise.fr/galerie</span><span class="vb-bw-sp"></span></div>
+<div class="vb-bw-page vb-adv">
+<div class="vb-bw-nav"><span class="vb-bw-logo">Salon Élise</span><span class="vb-bw-links"><span>Accueil</span><span>Le salon</span><span>Tarifs</span><span class="on">Galerie</span><span>Contact</span></span></div>
+<div class="vb-adv-head"><span class="vb-bw-h2">Nos réalisations</span><span class="vb-adv-chips"><span class="on">Tout</span><span>Coupes</span><span>Couleurs</span><span>Chignons</span></span></div>
+<div class="vb-adv-grid"><img class="" src="https://images.unsplash.com/photo-1554519934-e32b1629d9ee?auto=format&amp;fit=crop&amp;w=200&amp;h=200&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1619718633303-3e73266c5b6c?auto=format&amp;fit=crop&amp;crop=faces&amp;w=200&amp;h=200&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1672788709547-6d7f239972c3?auto=format&amp;fit=crop&amp;w=200&amp;h=200&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1554555819-f722cb0c01c5?auto=format&amp;fit=crop&amp;w=200&amp;h=200&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1629397685944-7073f5589754?auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=.62&amp;fp-y=.62&amp;fp-z=1.25&amp;w=200&amp;h=200&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1583743599150-3b6048ecf084?auto=format&amp;fit=crop&amp;w=200&amp;h=200&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1678026635562-0a2040428f0d?auto=format&amp;fit=crop&amp;w=200&amp;h=200&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1702236240794-58dc4c6895e5?auto=format&amp;fit=crop&amp;crop=faces&amp;w=200&amp;h=200&amp;q=70" alt="" loading="lazy" decoding="async"></div>
 </div>
 </div>
 <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #7A2333">Formule Avancé · 490 €</p>
@@ -386,9 +401,9 @@ section div[style*="gap: 48px"],section[style*="gap: 48px"]{gap:32px!important}
 
 <!-- Exemple Premium -->
 <div style="display: flex; flex-direction: column; gap: 16px">
-<div aria-hidden="true" style="border-radius: 16px; overflow: hidden; border: 1px solid #E2D8C6; background: #FBF7F5; box-shadow: 0 10px 30px rgba(28,26,23,.08)">
-<div style="height: 26px; background: #EEE7DC; display: flex; align-items: center; gap: 5px; padding: 0 12px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC4B2"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC4B2"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: #CFC4B2"></span></div>
-<div style="height: 250px; box-sizing: border-box; display: flex; flex-direction: column; font-size: 7px; color: #2A1E24">
+<div aria-hidden="true" class="vb-bw">
+<div class="vb-bw-bar"><span class="vb-bw-dots"><i></i><i></i><i></i></span><span class="vb-bw-url"><svg width="7" height="8" viewBox="0 0 10 12" aria-hidden="true"><path d="M2.5 5V3.5a2.5 2.5 0 0 1 5 0V5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1" y="5" width="8" height="6.5" rx="1.5" fill="currentColor"/></svg>salon-elise.fr/reserver</span><span class="vb-bw-sp"></span></div>
+<div class="vb-bw-page" style=" box-sizing: border-box; display: flex; flex-direction: column; font-size: 7px; color: #2A1E24">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid #EADCDD">
 <span style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 13px; color: #5B2A45">Salon Élise</span>
 <span style="display: flex; gap: 5px; font-size: 6px; color: #5A4A52"><span>Tarifs</span><span>Galerie</span><span>Mariage</span><span>Avis</span><span>Blog</span></span>
@@ -420,20 +435,19 @@ section div[style*="gap: 48px"],section[style*="gap: 48px"]{gap:32px!important}
 <div style="display: flex; flex-direction: column; gap: 6px">
 <div style="background: #fff; border: 1px solid #EADCDD; border-radius: 9px; padding: 6px 8px; display: flex; flex-direction: column; gap: 3px">
 <span style="display: flex; justify-content: space-between; align-items: center"><b style="font-size: 6.5px">Avis Google</b><span style="color: #B7791F; font-size: 7px; letter-spacing: .5px">★★★★★ <b style="color: #2A1E24">4,9</b></span></span>
-<span style="height: 3px; width: 95%; background: #EADCDD; border-radius: 2px"></span>
-<span style="height: 3px; width: 70%; background: #EADCDD; border-radius: 2px"></span>
+<span style="font-size: 6px; line-height: 1.4; color: #5A4A52">« Super balayage, Élise est très à l’écoute. Je recommande ! » <b style="color:#2A1E24">Camille R.</b></span>
 </div>
 <div style="background: #5B2A45; color: #fff; border-radius: 9px; padding: 6px 8px; display: flex; align-items: center; gap: 6px">
-<span style="width: 18px; height: 22px; border-radius: 9px 9px 3px 3px; background: #EFD9DC; flex: none"></span>
+<img class="vb-pm-wed" src="https://images.unsplash.com/photo-1629326017926-9cad9c909196?auto=format&amp;fit=crop&amp;crop=faces&amp;w=80&amp;h=100&amp;q=70" alt="" loading="lazy" decoding="async">
 <span style="display: flex; flex-direction: column; gap: 1px"><b style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.5px; font-weight: 500">Forfaits mariage</b><span style="font-size: 5.5px; color: #EBD5DE">Essai + jour J à domicile</span></span>
 </div>
 <div style="background: #fff; border: 1px solid #EADCDD; border-radius: 9px; padding: 6px 8px; display: flex; align-items: center; gap: 6px">
-<span style="width: 22px; height: 18px; border-radius: 4px; background: #F4E6E3; flex: none"></span>
+<img class="vb-pm-news" src="https://images.unsplash.com/photo-1605980766335-d3a41c7332a1?auto=format&amp;fit=crop&amp;crop=faces&amp;w=100&amp;h=80&amp;q=70" alt="" loading="lazy" decoding="async">
 <span style="display: flex; flex-direction: column; gap: 1px"><span style="font-size: 5px; font-weight: 600; letter-spacing: .08em; color: #8A4D6B">ACTUALITÉS</span><b style="font-size: 6.5px">Entretenir son balayage</b></span>
 </div>
 <div style="background: #fff; border: 1px solid #EADCDD; border-radius: 9px; padding: 6px 8px; display: flex; flex-direction: column; gap: 4px">
 <span style="font-size: 5px; font-weight: 600; letter-spacing: .08em; color: #8A4D6B">INSTAGRAM DU SALON</span>
-<span style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px"><span style="aspect-ratio: 1; border-radius: 3px; background: #EFD9DC"></span><span style="aspect-ratio: 1; border-radius: 3px; background: #F4E6E3"></span><span style="aspect-ratio: 1; border-radius: 3px; background: #EFD9DC"></span><span style="aspect-ratio: 1; border-radius: 3px; background: #F4E6E3"></span></span>
+<span class="vb-pm-insta"><img class="" src="https://images.unsplash.com/photo-1672788709547-6d7f239972c3?auto=format&amp;fit=crop&amp;w=90&amp;h=90&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1554519934-e32b1629d9ee?auto=format&amp;fit=crop&amp;w=90&amp;h=90&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1583743599150-3b6048ecf084?auto=format&amp;fit=crop&amp;w=90&amp;h=90&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1619718633303-3e73266c5b6c?auto=format&amp;fit=crop&amp;crop=faces&amp;w=90&amp;h=90&amp;q=70" alt="" loading="lazy" decoding="async"></span>
 </div>
 <div style="display: flex; gap: 3px; flex-wrap: wrap; margin-top: auto">
 <span style="background: #F4E6E3; color: #5B2A45; font-size: 5.5px; font-weight: 600; padding: 2px 5px; border-radius: 999px">Animations</span>
