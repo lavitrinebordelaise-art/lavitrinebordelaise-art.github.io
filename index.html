@@ -5,7 +5,7 @@
 <title>La Vitrine Bordelaise</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=Jost:wght@400;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%236E1F33'/%3E%3Crect x='8' y='11' width='32' height='27' rx='3.5' fill='%23FBF5E8'/%3E%3Cpath d='M8 14.5a3.5 3.5 0 0 1 3.5-3.5h25a3.5 3.5 0 0 1 3.5 3.5V17H8z' fill='%23EAD7AE'/%3E%3Ctext x='24' y='34' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='15' fill='%236E1F33'%3EVB%3C/text%3E%3C/svg%3E">
 <style>
 body{margin:0;background:#F6F1E7}
@@ -62,76 +62,84 @@ section div[style*="gap: 48px"],section[style*="gap: 48px"]{gap:32px!important}
 /* Haut de page : ordinateur et téléphone réalistes */
 .vb-mac{position:absolute;left:5%;top:14%;width:80%;filter:drop-shadow(0 30px 30px rgba(43,37,48,.22)) drop-shadow(0 6px 8px rgba(43,37,48,.12))}
 .vb-mac-lid{background:#0C0C0E;border-radius:16px 16px 4px 4px;padding:2.2% 2.2% 3%;box-shadow:0 0 0 1.5px #B9BBBF,0 0 0 2.5px #8E9096,inset 0 0 0 1px #2A2A2E}
-.vb-mac-screen{position:relative;aspect-ratio:16/10;border-radius:4px;overflow:hidden;background:#FBF7F3}
+.vb-mac-screen{position:relative;aspect-ratio:16/10;border-radius:4px;overflow:hidden;background:#FFFFFF}
 .vb-mac-notch{position:absolute;z-index:3;top:0;left:50%;transform:translateX(-50%);width:13%;height:3.6%;background:#0C0C0E;border-radius:0 0 5px 5px}
 .vb-mac-notch::after{content:"";position:absolute;left:50%;top:30%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#1E2A3A;box-shadow:inset 0 0 1px #4A6080}
 .vb-mac-base{position:relative;height:0;padding-bottom:3.2%;margin:0 -7.5%;background:linear-gradient(180deg,#F2F3F5 0%,#D9DBDF 35%,#B4B7BC 80%,#8F9297 100%);border-radius:2px 2px 14px 14px / 2px 2px 10px 10px;box-shadow:inset 0 1px 0 #FFF,inset 0 -1px 2px rgba(0,0,0,.25)}
 .vb-mac-base>span{position:absolute;left:50%;top:0;transform:translateX(-50%);width:15%;height:45%;background:linear-gradient(180deg,#B5B8BD,#D3D5D9);border-radius:0 0 8px 8px;box-shadow:inset 0 1px 2px rgba(0,0,0,.25)}
 .vb-glare{position:absolute;inset:0;z-index:4;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 38%,rgba(255,255,255,0) 38.5%)}
-.vb-site{position:absolute;inset:0;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif;color:#2A1E24}
-.vb-site-nav{display:flex;justify-content:space-between;align-items:center;padding:4.6% 4.5% 2.4%;border-bottom:1px solid #EFE4E2}
-.vb-site-logo{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;font-size:12px;color:#5B2A45}
-.vb-site-links{display:flex;gap:9px;align-items:center;font-size:6.5px;color:#5A4A52}
-.vb-site-btn{background:#5B2A45;color:#fff;font-weight:600;padding:3.5px 8px;border-radius:999px;white-space:nowrap}
-.vb-site-btn2{border:1px solid #5B2A45;color:#5B2A45;font-weight:600;padding:2.5px 8px;border-radius:999px;white-space:nowrap}
+.vb-site{position:absolute;inset:0;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif;color:#1E2622}
+.vb-site-nav{display:flex;justify-content:space-between;align-items:center;padding:4.6% 4.5% 2.4%;border-bottom:1px solid #E8EDE8}
+.vb-site-logo{font-family:Jost,'Helvetica Neue',sans-serif;font-weight:700;font-size:12px;color:#2F4A3E}
+.vb-site-links{display:flex;gap:9px;align-items:center;font-size:6.5px;color:#55605A}
+.vb-site-btn{background:#2F4A3E;color:#fff;font-weight:600;padding:3.5px 8px;border-radius:999px;white-space:nowrap}
+.vb-site-btn2{border:1px solid #2F4A3E;color:#2F4A3E;font-weight:600;padding:2.5px 8px;border-radius:999px;white-space:nowrap}
 .vb-site-hero{flex:1;display:flex;gap:4%;align-items:stretch;padding:4% 0 4% 4.5%;min-height:0}
 .vb-site-txt{flex:1.05;display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:0}
-.vb-site-kick{font-size:5.5px;letter-spacing:.14em;text-transform:uppercase;color:#8A4D6B;font-weight:600}
-.vb-site-h{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:18px;line-height:1.08;color:#2A1E24}
-.vb-site-p{font-size:6.5px;line-height:1.5;color:#6A5A62}
+.vb-site-kick{font-size:5.5px;letter-spacing:.14em;text-transform:uppercase;color:#5E7D6B;font-weight:600}
+.vb-site-h{font-family:Jost,'Helvetica Neue',sans-serif;font-weight:700;font-size:18px;line-height:1.08;color:#1E2622}
+.vb-site-p{font-size:6.5px;line-height:1.5;color:#5F6B64}
 .vb-site-ctas{display:flex;gap:5px;font-size:6px;margin-top:2px}
-.vb-site-stars{font-size:5.5px;color:#6A5A62;letter-spacing:.02em}.vb-site-stars b{color:#2A1E24}
+.vb-site-stars{font-size:5.5px;color:#5F6B64;letter-spacing:.02em}.vb-site-stars b{color:#1E2622}
 .vb-site-photos{flex:1;position:relative;min-width:0}
-.vb-site-photos img{position:absolute;object-fit:cover;display:block;background:#EADBD6}
+.vb-site-photos img{position:absolute;object-fit:cover;display:block;background:#E3E9E3}
 .vb-site-photos img:first-child{right:0;top:0;width:90%;height:100%;border-radius:40px 0 0 0}
-.vb-site-photos img:last-child{left:0;bottom:6%;width:40%;aspect-ratio:1;border-radius:8px;border:2px solid #FBF7F3;box-shadow:0 6px 14px rgba(42,30,36,.25)}
+.vb-site-photos img:last-child{left:0;bottom:6%;width:40%;aspect-ratio:1;border-radius:8px;border:2px solid #FFFFFF;box-shadow:0 6px 14px rgba(20,32,26,.25)}
 .vb-phone{position:absolute;right:5%;bottom:5%;width:27%;max-width:156px;min-width:108px;padding:4.5px;border-radius:30px;background:linear-gradient(145deg,#4A4744,#1C1B1A 40%,#2E2C2A);box-shadow:0 0 0 1.2px #9A958F,inset 0 0 1px 1px rgba(255,255,255,.18),0 26px 40px rgba(43,37,48,.32),0 6px 10px rgba(43,37,48,.18)}
 .vb-phone-btn{position:absolute;width:2.5px;background:linear-gradient(90deg,#6E6A66,#9A958F);border-radius:2px}
 .vb-pb1{left:-2.5px;top:20%;height:5%}.vb-pb2{left:-2.5px;top:28%;height:9%}.vb-pb3{right:-2.5px;top:26%;height:13%}
-.vb-phone-screen{position:relative;aspect-ratio:9/19.5;border-radius:26px;overflow:hidden;background:#FBF7F3;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif;color:#2A1E24}
+.vb-phone-screen{position:relative;aspect-ratio:9/19.5;border-radius:26px;overflow:hidden;background:#FFFFFF;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif;color:#1E2622}
 .vb-island{position:absolute;z-index:3;top:2.4%;left:50%;transform:translateX(-50%);width:32%;height:3.4%;border-radius:999px;background:#000}
 .vb-status{display:flex;justify-content:space-between;align-items:center;padding:7% 10% 0 12%;height:6%;font-size:7px;color:#1C1A17}.vb-status svg{fill:currentColor;margin-left:3px}
 .vb-m-nav{display:flex;justify-content:space-between;align-items:center;padding:6% 8% 5%}
 .vb-m-nav .vb-site-logo{font-size:10px}
-.vb-m-burger{display:flex;flex-direction:column;gap:2px}.vb-m-burger i{display:block;width:10px;height:1.4px;background:#5B2A45;border-radius:1px}
+.vb-m-burger{display:flex;flex-direction:column;gap:2px}.vb-m-burger i{display:block;width:10px;height:1.4px;background:#2F4A3E;border-radius:1px}
 .vb-m-hero{position:relative;margin:0 6%;height:40%;border-radius:14px;overflow:hidden}
-.vb-m-hero img{width:100%;height:100%;object-fit:cover;display:block;background:#EADBD6}
-.vb-m-hero span{position:absolute;left:0;right:0;bottom:0;padding:24% 9% 9%;font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:11px;line-height:1.15;color:#fff;background:linear-gradient(180deg,rgba(42,30,36,0),rgba(42,30,36,.75))}
+.vb-m-hero img{width:100%;height:100%;object-fit:cover;display:block;background:#E3E9E3}
+.vb-m-hero span{position:absolute;left:0;right:0;bottom:0;padding:24% 9% 9%;font-family:Jost,'Helvetica Neue',sans-serif;font-weight:700;font-size:11px;line-height:1.15;color:#fff;background:linear-gradient(180deg,rgba(20,32,26,0),rgba(20,32,26,.75))}
 .vb-m-list{display:flex;flex-direction:column;gap:4px;padding:7% 8% 0}
-.vb-m-list>span{display:flex;justify-content:space-between;font-size:6.5px;border-bottom:1px dotted #C99AA8;padding-bottom:3px}
-.vb-m-cta{margin:auto 7% 0;background:#5B2A45;color:#fff;font-size:7px;font-weight:600;text-align:center;padding:6px;border-radius:999px}
+.vb-m-list>span{display:flex;justify-content:space-between;font-size:6.5px;border-bottom:1px dotted #A9BBAF;padding-bottom:3px}
+.vb-m-cta{margin:auto 7% 0;background:#2F4A3E;color:#fff;font-size:7px;font-weight:600;text-align:center;padding:6px;border-radius:999px}
 .vb-m-home{align-self:center;width:36%;height:3px;border-radius:2px;background:#1C1A17;margin:7% 0 4%}
 @media (max-width:600px){.vb-site-h{font-size:12px!important}.vb-site-p,.vb-site-stars{display:none}.vb-site-links>span:not(.vb-site-btn){display:none}.vb-mac{top:12%;left:4%;width:84%}}
 /* Formules : fenêtres de navigateur réalistes */
-.vb-bw{border-radius:12px;overflow:hidden;background:#FBF7F3;border:1px solid rgba(28,26,23,.12);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 22px 44px -12px rgba(43,37,48,.28),0 6px 14px rgba(43,37,48,.08)}
+.vb-bw{border-radius:12px;overflow:hidden;background:#FFFFFF;border:1px solid rgba(28,26,23,.12);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 22px 44px -12px rgba(43,37,48,.28),0 6px 14px rgba(43,37,48,.08)}
 .vb-bw-bar{height:30px;display:flex;align-items:center;gap:10px;padding:0 10px;background:linear-gradient(#F3EFEA,#E8E3DC);border-bottom:1px solid #D8D1C6}
 .vb-bw-dots{display:flex;gap:6px;flex:1}.vb-bw-dots i{width:10px;height:10px;border-radius:50%;background:#FF5F57;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.18)}.vb-bw-dots i:nth-child(2){background:#FEBC2E}.vb-bw-dots i:nth-child(3){background:#28C840}
 .vb-bw-url{flex:0 1 60%;display:flex;align-items:center;justify-content:center;gap:5px;height:19px;border-radius:6px;background:#FFFFFF;border:1px solid #DDD6CC;font-size:9.5px;color:#5E574E;white-space:nowrap;overflow:hidden}.vb-bw-url svg{color:#8E877D;flex:none}
 .vb-bw-sp{flex:1}
-.vb-bw-page{height:250px;box-sizing:border-box;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif;color:#2A1E24;overflow:hidden}
-.vb-bw img{display:block;object-fit:cover;background:#EADBD6}
-.vb-bw-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid #EFE4E2}
-.vb-bw-logo{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;font-size:14px;color:#5B2A45}
-.vb-bw-links{display:flex;gap:8px;font-size:7.5px;color:#5A4A52}.vb-bw-links .on{color:#5B2A45;font-weight:700;border-bottom:1.5px solid #5B2A45}
-.vb-bw-btn{background:#5B2A45;color:#fff;font-size:7.5px;font-weight:600;padding:4px 9px;border-radius:999px;white-space:nowrap}
-.vb-bw-kick{font-size:6px;letter-spacing:.14em;text-transform:uppercase;color:#8A4D6B;font-weight:600}
-.vb-bw-h{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:17px;line-height:1.1}
-.vb-bw-h2{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:15px}
-.vb-bw-p{font-size:7.5px;line-height:1.5;color:#6A5A62}
+.vb-bw-page{height:250px;box-sizing:border-box;display:flex;flex-direction:column;font-family:Inter,system-ui,sans-serif;color:#1E2622;overflow:hidden}
+.vb-bw img{display:block;object-fit:cover;background:#E3E9E3}
+.vb-bw-nav{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 16px;border-bottom:1px solid #E8EDE8}
+.vb-bw-logo{font-family:Jost,'Helvetica Neue',sans-serif;font-weight:700;font-size:14px;color:#2F4A3E}
+.vb-bw-links{display:flex;gap:8px;font-size:7.5px;color:#55605A}.vb-bw-links .on{color:#2F4A3E;font-weight:700;border-bottom:1.5px solid #2F4A3E}
+.vb-bw-btn{background:#2F4A3E;color:#fff;font-size:7.5px;font-weight:600;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.vb-bw-kick{font-size:6px;letter-spacing:.14em;text-transform:uppercase;color:#5E7D6B;font-weight:600}
+.vb-bw-h{font-family:Jost,'Helvetica Neue',sans-serif;font-weight:700;font-size:17px;line-height:1.1}
+.vb-bw-h2{font-family:Jost,'Helvetica Neue',sans-serif;font-weight:700;font-size:15px}
+.vb-bw-p{font-size:7.5px;line-height:1.5;color:#5F6B64}
 .vb-std-hero{flex:1;display:flex;gap:12px;padding:12px 0 8px 16px;min-height:0}
 .vb-std-txt{flex:1.1;display:flex;flex-direction:column;justify-content:center;gap:7px}
 .vb-std-pics{flex:1;position:relative}
 .vb-std-a{position:absolute;right:0;top:0;width:82%;height:100%;border-radius:60px 0 0 0}
-.vb-std-b{position:absolute;left:0;bottom:4px;width:44%;aspect-ratio:1;border-radius:8px;border:2px solid #FBF7F3;box-shadow:0 6px 14px rgba(42,30,36,.25)}
-.vb-std-info{display:flex;border-top:1px solid #EFE4E2;background:#F6EEEB}
-.vb-std-info>span{flex:1;padding:7px 10px;font-size:6.5px;color:#5A4A52;display:flex;flex-direction:column;gap:1px}.vb-std-info>span+span{border-left:1px solid #EFE4E2}.vb-std-info b{font-size:6px;letter-spacing:.08em;text-transform:uppercase;color:#8A4D6B}
+.vb-std-b{position:absolute;left:0;bottom:4px;width:44%;aspect-ratio:1;border-radius:8px;border:2px solid #FFFFFF;box-shadow:0 6px 14px rgba(20,32,26,.25)}
+.vb-std-info{display:flex;border-top:1px solid #E8EDE8;background:#F3F6F3}
+.vb-std-info>span{flex:1;padding:7px 10px;font-size:6.5px;color:#55605A;display:flex;flex-direction:column;gap:1px}.vb-std-info>span+span{border-left:1px solid #E8EDE8}.vb-std-info b{font-size:6px;letter-spacing:.08em;text-transform:uppercase;color:#5E7D6B}
 .vb-adv-head{display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 0 8px}
-.vb-adv-chips{display:flex;gap:4px}.vb-adv-chips span{font-size:6.5px;padding:3px 8px;border-radius:999px;border:1px solid #EADCDD;background:#fff;color:#5A4A52}.vb-adv-chips .on{background:#5B2A45;border-color:#5B2A45;color:#fff}
+.vb-adv-chips{display:flex;gap:4px}.vb-adv-chips span{font-size:6.5px;padding:3px 8px;border-radius:999px;border:1px solid #DDE5DD;background:#fff;color:#55605A}.vb-adv-chips .on{background:#2F4A3E;border-color:#2F4A3E;color:#fff}
 .vb-adv-grid{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:5px;padding:0 14px 12px;min-height:0}
 .vb-adv-grid img{width:100%;height:100%;border-radius:6px}
 .vb-pm-wed{width:20px;height:24px;border-radius:9px 9px 3px 3px;flex:none}
 .vb-pm-news{width:24px;height:19px;border-radius:4px;flex:none}
 .vb-pm-insta{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.vb-pm-insta img{width:100%;aspect-ratio:1;border-radius:3px}
+/* Identité propre du salon d'exemple (Salon Élise) : vert sauge, typo Jost */
+.vb-site-logo,.vb-bw-logo{font-weight:500!important;text-transform:uppercase;letter-spacing:.28em;font-size:10px!important}
+.vb-m-nav .vb-site-logo{font-size:8.5px!important}
+.vb-site-h,.vb-bw-h,.vb-bw-h2,.vb-m-hero span{font-weight:500!important;letter-spacing:-.01em}
+.vb-site-btn,.vb-site-btn2,.vb-bw-btn,.vb-m-cta{border-radius:3px!important}
+.vb-adv-grid img,.vb-site-photos img:last-child,.vb-std-b{border-radius:2px!important}
+.vb-site-photos img:first-child,.vb-std-a{border-radius:0!important}
+.vb-m-hero{border-radius:4px!important}
 </style>
 </head>
 <body>
@@ -403,56 +411,56 @@ section div[style*="gap: 48px"],section[style*="gap: 48px"]{gap:32px!important}
 <div style="display: flex; flex-direction: column; gap: 16px">
 <div aria-hidden="true" class="vb-bw">
 <div class="vb-bw-bar"><span class="vb-bw-dots"><i></i><i></i><i></i></span><span class="vb-bw-url"><svg width="7" height="8" viewBox="0 0 10 12" aria-hidden="true"><path d="M2.5 5V3.5a2.5 2.5 0 0 1 5 0V5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1" y="5" width="8" height="6.5" rx="1.5" fill="currentColor"/></svg>salon-elise.fr/reserver</span><span class="vb-bw-sp"></span></div>
-<div class="vb-bw-page" style=" box-sizing: border-box; display: flex; flex-direction: column; font-size: 7px; color: #2A1E24">
-<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid #EADCDD">
-<span style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 13px; color: #5B2A45">Salon Élise</span>
-<span style="display: flex; gap: 5px; font-size: 6px; color: #5A4A52"><span>Tarifs</span><span>Galerie</span><span>Mariage</span><span>Avis</span><span>Blog</span></span>
-<span style="background: #5B2A45; color: #fff; font-size: 6.5px; font-weight: 600; padding: 4px 7px; border-radius: 999px; white-space: nowrap">Réserver en ligne</span>
+<div class="vb-bw-page" style=" box-sizing: border-box; display: flex; flex-direction: column; font-size: 7px; color: #1E2622">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid #DDE5DD">
+<span style="font-family: Jost, 'Helvetica Neue', sans-serif; font-size: 13px; color: #2F4A3E">Salon Élise</span>
+<span style="display: flex; gap: 5px; font-size: 6px; color: #55605A"><span>Tarifs</span><span>Galerie</span><span>Mariage</span><span>Avis</span><span>Blog</span></span>
+<span style="background: #2F4A3E; color: #fff; font-size: 6.5px; font-weight: 600; padding: 4px 7px; border-radius: 999px; white-space: nowrap">Réserver en ligne</span>
 </div>
 <div style="flex: 1; display: grid; grid-template-columns: 1.15fr 1fr; gap: 7px; padding: 8px 10px 10px">
-<div style="background: #fff; border: 1px solid #EADCDD; border-radius: 9px; padding: 8px; display: flex; flex-direction: column; gap: 6px">
-<span style="display: flex; justify-content: space-between; align-items: center"><b style="font-family: 'Playfair Display', Georgia, serif; font-size: 10px; font-weight: 500">Réservation</b><span style="background: #F4E6E3; color: #5B2A45; font-size: 5.5px; font-weight: 600; padding: 2px 5px; border-radius: 999px">24 h/24</span></span>
+<div style="background: #fff; border: 1px solid #DDE5DD; border-radius: 9px; padding: 8px; display: flex; flex-direction: column; gap: 6px">
+<span style="display: flex; justify-content: space-between; align-items: center"><b style="font-family: Jost, 'Helvetica Neue', sans-serif; font-size: 10px; font-weight: 500">Réservation</b><span style="background: #EAF0EA; color: #2F4A3E; font-size: 5.5px; font-weight: 600; padding: 2px 5px; border-radius: 999px">24 h/24</span></span>
 <span style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px">
-<span style="border: 1px solid #EADCDD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">mar.<br><b>9</b></span>
-<span style="background: #5B2A45; color: #fff; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">mer.<br><b>10</b></span>
-<span style="border: 1px solid #EADCDD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">jeu.<br><b>11</b></span>
-<span style="border: 1px solid #EADCDD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">ven.<br><b>12</b></span>
+<span style="border: 1px solid #DDE5DD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">mar.<br><b>9</b></span>
+<span style="background: #2F4A3E; color: #fff; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">mer.<br><b>10</b></span>
+<span style="border: 1px solid #DDE5DD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">jeu.<br><b>11</b></span>
+<span style="border: 1px solid #DDE5DD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">ven.<br><b>12</b></span>
 </span>
 <span style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px">
-<span style="border: 1px solid #EADCDD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">9h00</span>
-<span style="background: #5B2A45; color: #fff; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">10h00</span>
-<span style="border: 1px solid #EADCDD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px; color: #B9AAB0; text-decoration: line-through">11h00</span>
-<span style="border: 1px solid #EADCDD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">14h00</span>
-<span style="border: 1px solid #EADCDD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">15h30</span>
-<span style="border: 1px solid #EADCDD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">16h00</span>
+<span style="border: 1px solid #DDE5DD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">9h00</span>
+<span style="background: #2F4A3E; color: #fff; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">10h00</span>
+<span style="border: 1px solid #DDE5DD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px; color: #A9B3AD; text-decoration: line-through">11h00</span>
+<span style="border: 1px solid #DDE5DD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">14h00</span>
+<span style="border: 1px solid #DDE5DD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">15h30</span>
+<span style="border: 1px solid #DDE5DD; border-radius: 5px; text-align: center; padding: 3px 0; font-size: 6px">16h00</span>
 </span>
 <span style="display: flex; flex-direction: column; gap: 3px; margin-top: 2px">
-<span style="display: flex; justify-content: space-between; align-items: center; border: 1px solid #5B2A45; background: #F4E6E3; border-radius: 5px; padding: 4px 6px; font-size: 6px"><span><b>Balayage + patine</b><br><span style="color: #5A4A52">2 h 30</span></span><b style="color: #5B2A45">✓</b></span>
-<span style="display: flex; justify-content: space-between; align-items: center; border: 1px solid #EADCDD; border-radius: 5px; padding: 4px 6px; font-size: 6px"><span><b>Coupe, brushing</b><br><span style="color: #5A4A52">1 h</span></span></span>
+<span style="display: flex; justify-content: space-between; align-items: center; border: 1px solid #2F4A3E; background: #EAF0EA; border-radius: 5px; padding: 4px 6px; font-size: 6px"><span><b>Balayage + patine</b><br><span style="color: #55605A">2 h 30</span></span><b style="color: #2F4A3E">✓</b></span>
+<span style="display: flex; justify-content: space-between; align-items: center; border: 1px solid #DDE5DD; border-radius: 5px; padding: 4px 6px; font-size: 6px"><span><b>Coupe, brushing</b><br><span style="color: #55605A">1 h</span></span></span>
 </span>
-<span style="margin-top: auto; background: #5B2A45; color: #fff; text-align: center; font-weight: 600; font-size: 6.5px; padding: 5px; border-radius: 999px">Confirmer · rappel par SMS</span>
+<span style="margin-top: auto; background: #2F4A3E; color: #fff; text-align: center; font-weight: 600; font-size: 6.5px; padding: 5px; border-radius: 999px">Confirmer · rappel par SMS</span>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
-<div style="background: #fff; border: 1px solid #EADCDD; border-radius: 9px; padding: 6px 8px; display: flex; flex-direction: column; gap: 3px">
-<span style="display: flex; justify-content: space-between; align-items: center"><b style="font-size: 6.5px">Avis Google</b><span style="color: #B7791F; font-size: 7px; letter-spacing: .5px">★★★★★ <b style="color: #2A1E24">4,9</b></span></span>
-<span style="font-size: 6px; line-height: 1.4; color: #5A4A52">« Super balayage, Élise est très à l’écoute. Je recommande ! » <b style="color:#2A1E24">Camille R.</b></span>
+<div style="background: #fff; border: 1px solid #DDE5DD; border-radius: 9px; padding: 6px 8px; display: flex; flex-direction: column; gap: 3px">
+<span style="display: flex; justify-content: space-between; align-items: center"><b style="font-size: 6.5px">Avis Google</b><span style="color: #B7791F; font-size: 7px; letter-spacing: .5px">★★★★★ <b style="color: #1E2622">4,9</b></span></span>
+<span style="font-size: 6px; line-height: 1.4; color: #55605A">« Super balayage, Élise est très à l’écoute. Je recommande ! » <b style="color:#1E2622">Camille R.</b></span>
 </div>
-<div style="background: #5B2A45; color: #fff; border-radius: 9px; padding: 6px 8px; display: flex; align-items: center; gap: 6px">
+<div style="background: #2F4A3E; color: #fff; border-radius: 9px; padding: 6px 8px; display: flex; align-items: center; gap: 6px">
 <img class="vb-pm-wed" src="https://images.unsplash.com/photo-1629326017926-9cad9c909196?auto=format&amp;fit=crop&amp;crop=faces&amp;w=80&amp;h=100&amp;q=70" alt="" loading="lazy" decoding="async">
-<span style="display: flex; flex-direction: column; gap: 1px"><b style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.5px; font-weight: 500">Forfaits mariage</b><span style="font-size: 5.5px; color: #EBD5DE">Essai + jour J à domicile</span></span>
+<span style="display: flex; flex-direction: column; gap: 1px"><b style="font-family: Jost, 'Helvetica Neue', sans-serif; font-size: 8.5px; font-weight: 500">Forfaits mariage</b><span style="font-size: 5.5px; color: #CFDCD3">Essai + jour J à domicile</span></span>
 </div>
-<div style="background: #fff; border: 1px solid #EADCDD; border-radius: 9px; padding: 6px 8px; display: flex; align-items: center; gap: 6px">
+<div style="background: #fff; border: 1px solid #DDE5DD; border-radius: 9px; padding: 6px 8px; display: flex; align-items: center; gap: 6px">
 <img class="vb-pm-news" src="https://images.unsplash.com/photo-1605980766335-d3a41c7332a1?auto=format&amp;fit=crop&amp;crop=faces&amp;w=100&amp;h=80&amp;q=70" alt="" loading="lazy" decoding="async">
-<span style="display: flex; flex-direction: column; gap: 1px"><span style="font-size: 5px; font-weight: 600; letter-spacing: .08em; color: #8A4D6B">ACTUALITÉS</span><b style="font-size: 6.5px">Entretenir son balayage</b></span>
+<span style="display: flex; flex-direction: column; gap: 1px"><span style="font-size: 5px; font-weight: 600; letter-spacing: .08em; color: #5E7D6B">ACTUALITÉS</span><b style="font-size: 6.5px">Entretenir son balayage</b></span>
 </div>
-<div style="background: #fff; border: 1px solid #EADCDD; border-radius: 9px; padding: 6px 8px; display: flex; flex-direction: column; gap: 4px">
-<span style="font-size: 5px; font-weight: 600; letter-spacing: .08em; color: #8A4D6B">INSTAGRAM DU SALON</span>
+<div style="background: #fff; border: 1px solid #DDE5DD; border-radius: 9px; padding: 6px 8px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 5px; font-weight: 600; letter-spacing: .08em; color: #5E7D6B">INSTAGRAM DU SALON</span>
 <span class="vb-pm-insta"><img class="" src="https://images.unsplash.com/photo-1672788709547-6d7f239972c3?auto=format&amp;fit=crop&amp;w=90&amp;h=90&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1554519934-e32b1629d9ee?auto=format&amp;fit=crop&amp;w=90&amp;h=90&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1583743599150-3b6048ecf084?auto=format&amp;fit=crop&amp;w=90&amp;h=90&amp;q=70" alt="" loading="lazy" decoding="async"><img class="" src="https://images.unsplash.com/photo-1619718633303-3e73266c5b6c?auto=format&amp;fit=crop&amp;crop=faces&amp;w=90&amp;h=90&amp;q=70" alt="" loading="lazy" decoding="async"></span>
 </div>
 <div style="display: flex; gap: 3px; flex-wrap: wrap; margin-top: auto">
-<span style="background: #F4E6E3; color: #5B2A45; font-size: 5.5px; font-weight: 600; padding: 2px 5px; border-radius: 999px">Animations</span>
-<span style="background: #F4E6E3; color: #5B2A45; font-size: 5.5px; font-weight: 600; padding: 2px 5px; border-radius: 999px">Google local</span>
-<span style="background: #F4E6E3; color: #5B2A45; font-size: 5.5px; font-weight: 600; padding: 2px 5px; border-radius: 999px">FAQ</span>
+<span style="background: #EAF0EA; color: #2F4A3E; font-size: 5.5px; font-weight: 600; padding: 2px 5px; border-radius: 999px">Animations</span>
+<span style="background: #EAF0EA; color: #2F4A3E; font-size: 5.5px; font-weight: 600; padding: 2px 5px; border-radius: 999px">Google local</span>
+<span style="background: #EAF0EA; color: #2F4A3E; font-size: 5.5px; font-weight: 600; padding: 2px 5px; border-radius: 999px">FAQ</span>
 </div>
 </div>
 </div>
