@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://lavitrinebordelaise.fr/</loc>
-    <lastmod>2026-12-09</lastmod>
-  </url>
+  <url><loc>https://lavitrinebordelaise.fr/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/offres/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/realisations/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/methode/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/metiers/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/metiers/coiffure-beaute/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/metiers/artisans/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/metiers/restaurants/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/equipe/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/faq/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/contact/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/mentions-legales/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://lavitrinebordelaise.fr/confidentialite/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
